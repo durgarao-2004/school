@@ -79,7 +79,9 @@ if (U) {
     if (fs.existsSync(path.join(OUT, img))) imgs.push(img);
   }
   const vids = [...h.matchAll(/data-video="(assets\/video\/([\w-]+)\.mp4)" data-cap="([^"]+)"/g)];
-  const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+  // data-cap values are already HTML-escaped; decode first so the XML is escaped exactly once
+  const unesc = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+  const esc = (s) => unesc(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
   const seenV = new Set();
   const videoXml = vids.filter((v) => !seenV.has(v[1]) && seenV.add(v[1])).map((v) => `
     <video:video>
