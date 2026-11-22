@@ -22,7 +22,7 @@ assets/css/style.css    Styles
 assets/js/main.js       Loader, video popup, slider, gallery, enquiry form
 assets/js/legal.js      Mobile menu for the Privacy and Terms pages
 assets/img/             Photos (WebP) + logo
-assets/video/           15 videos (MP4) + poster frames (JPG)
+assets/video/           20 videos (MP4) + poster frames (JPG)
 assets/icons/           Favicon, app icons, social share image
 ```
 
@@ -58,7 +58,7 @@ later add a custom domain such as `www.sarathschool.in`, just redeploy and it up
 - Page title and description target **"Sarath English Medium School"** and **"Sarath Public School"**
   plus Pedagantyada, Gajuwaka, BJR Nagar Colony and Visakhapatnam.
 - Google structured data (schema.org): School with both names, address, map position, phone,
-  opening hours (Mon–Sat 8:30–5:00), Instagram, chairman; FAQ; all 14 videos.
+  opening hours (Mon–Sat 8:30–5:00), Instagram, chairman; FAQ; all 19 videos; achievements (SSC 2026 toppers, quiz, library week).
 - One clear H1, descriptive alt text on every image, FAQ including "Is Sarath Public School the
   same as Sarath English Medium School?".
 - `sitemap.xml` with every image and video, `robots.txt`, canonical URL, social preview tags,
@@ -92,6 +92,8 @@ Also put the website link in the Instagram bio (@sarathschool) and the Justdial 
 | Popup video and text | `index.html`, the `popup` block |
 | Videos | `index.html`, the `videos` and `voices` sections (copy one `vcard` line, change the file name) |
 | Gallery photos | `assets/js/main.js`, the `G` list (`[file name, category, caption]`) |
+| Achievements / toppers | `index.html`, the `achievements` section (and the `award` list in the `ld+json` script) |
+| Managing Director | `index.html`, the `md` section (add his name in the `figcaption`) |
 | Zero hour timetable | `index.html`, the `zero-hour` section |
 | FAQ | `index.html` FAQ block **and** the matching `FAQPage` entry in the `ld+json` script |
 

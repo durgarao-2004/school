@@ -6,6 +6,11 @@
 
   /* gallery data */
   var G=[
+    ['deepotsav-class-1','festivals','Sarath Deepotsav 2026'],['playthopia-fest-1','celebrations','Playthopia Fest 2026'],['diwali-diyas-rangoli','festivals','Lighting diyas on the rangoli'],
+    ['playthopia-fest-3','celebrations','Playthopia Fest 2026'],['diwali-puja-kids','festivals','Diwali puja with our little ones'],['deepotsav-class-2','festivals','Deepotsav class photo'],
+    ['students-in-uniform','classroom','Sarath students in uniform'],['playthopia-fest-4','celebrations','Playthopia Fest class photo'],['deepotsav-entrance','festivals','Deepotsav 2026 at our gate'],
+    ['playthopia-fest-5','celebrations','Playthopia Fest class photo'],['diwali-puja-diyas','festivals','Diyas for Diwali'],['deepotsav-class-3','festivals','Deepotsav class photo'],
+    ['managing-director-session','stage','Managing Director presenting a session'],['ssc-toppers-building','campus','SSC 2026 toppers banner on our building'],['playthopia-fest-2','celebrations','Playthopia Fest 2026'],
     ['cultural-day-stage','celebrations','Cultural day on stage'],['classroom-cheer','classroom','Classroom cheer'],['bharatanatyam-science-expo','stage','Bharatanatyam at Science Expo 2026'],
     ['independence-day-salute','celebrations','Independence Day salute'],['art-competition','classroom','Art competition'],
     ['republic-day-costumes','celebrations','Republic Day colours'],['media-club-speaking','stage','Speaking on stage'],['classroom-reading','classroom','Reading together'],
@@ -91,6 +96,7 @@
   function showLB(html,cap){$('#lbMedia').innerHTML=html;$('#lbCap').textContent=cap;openM('lightbox');var v=$('#lbMedia video');if(v){var p=v.play();p&&p.catch&&p.catch(function(){})}}
   mas.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var im=$('img',b);showLB('<img src="'+im.getAttribute('src')+'" alt="'+im.alt+'">',b.dataset.cap)});
   $$('.vcard').forEach(function(c){c.addEventListener('click',function(){showLB('<video src="'+c.dataset.video+'" controls playsinline></video>',c.dataset.cap)})});
+  $$('[data-play]').forEach(function(c){c.addEventListener('click',function(){showLB('<video src="'+c.dataset.play+'" controls playsinline></video>',c.dataset.cap)})});
 
   /* zero hour: highlight today's activity */
   var dow=new Date().getDay();
