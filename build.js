@@ -36,6 +36,20 @@ const U = siteUrl();
 fs.rmSync(OUT, { recursive: true, force: true });
 copyDir(ROOT, OUT);
 
+// Cache-busting: point every page at ?v=<content hash> of style.css / main.js,
+// so phones never keep an old stylesheet after an update.
+{
+  const crypto = require('crypto');
+  const ver = (rel) => crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, rel))).digest('hex').slice(0, 8);
+  const v = { 'assets/css/style.css': ver('assets/css/style.css'), 'assets/js/main.js': ver('assets/js/main.js') };
+  for (const page of fs.readdirSync(OUT).filter((f) => f.endsWith('.html'))) {
+    const f = path.join(OUT, page);
+    let html = fs.readFileSync(f, 'utf8');
+    for (const [asset, hash] of Object.entries(v)) html = html.replace(new RegExp(asset.replace(/[./]/g, '\\$&') + '(?:\\?v=\\w+)?', 'g'), `${asset}?v=${hash}`);
+    fs.writeFileSync(f, html);
+  }
+}
+
 if (U) {
   const file = path.join(OUT, 'index.html');
   let h = fs.readFileSync(file, 'utf8');
