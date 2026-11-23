@@ -93,7 +93,7 @@ Also put the website link in the Instagram bio (@sarathschool) and the Justdial 
 | Videos | `index.html`, the `videos` and `voices` sections (copy one `vcard` line, change the file name) |
 | Gallery photos | `assets/js/main.js`, the `G` list (`[file name, category, caption]`) |
 | Achievements / toppers | `index.html`, the `achievements` section (and the `award` list in the `ld+json` script) |
-| Managing Director | `index.html`, the `md` section (add his name in the `figcaption`) |
+| Chairman / Managing Director | `index.html`, the `chair` and `md` sections (and `employee` in the `ld+json` script) |
 | Zero hour timetable | `index.html`, the `zero-hour` section |
 | FAQ | `index.html` FAQ block **and** the matching `FAQPage` entry in the `ld+json` script |
 
