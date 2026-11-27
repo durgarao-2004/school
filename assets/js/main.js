@@ -6,6 +6,7 @@
 
   /* gallery data */
   var G=[
+    ['pranathi-deo-award','stage','P. Pranathi honoured by the DEO, Visakhapatnam'],
     ['deepotsav-class-1','festivals','Sarath Deepotsav 2026'],['playthopia-fest-1','celebrations','Playthopia Fest 2026'],['diwali-diyas-rangoli','festivals','Lighting diyas on the rangoli'],
     ['playthopia-fest-3','celebrations','Playthopia Fest 2026'],['diwali-puja-kids','festivals','Diwali puja with our little ones'],['deepotsav-class-2','festivals','Deepotsav class photo'],
     ['students-in-uniform','classroom','Sarath students in uniform'],['playthopia-fest-4','celebrations','Playthopia Fest class photo'],['deepotsav-entrance','festivals','Deepotsav 2026 at our gate'],
@@ -96,6 +97,7 @@
   function showLB(html,cap){$('#lbMedia').innerHTML=html;$('#lbCap').textContent=cap;openM('lightbox');var v=$('#lbMedia video');if(v){var p=v.play();p&&p.catch&&p.catch(function(){})}}
   mas.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var im=$('img',b);showLB('<img src="'+im.getAttribute('src')+'" alt="'+im.alt+'">',b.dataset.cap)});
   $$('.vcard').forEach(function(c){c.addEventListener('click',function(){showLB('<video src="'+c.dataset.video+'" controls playsinline></video>',c.dataset.cap)})});
+  $$('[data-img]').forEach(function(c){c.addEventListener('click',function(){showLB('<img src="'+c.dataset.img+'" alt="'+c.dataset.cap.replace(/"/g,'&quot;')+'">',c.dataset.cap)})});
   $$('[data-play]').forEach(function(c){c.addEventListener('click',function(){showLB('<video src="'+c.dataset.play+'" controls playsinline></video>',c.dataset.cap)})});
 
   /* zero hour: highlight today's activity */
