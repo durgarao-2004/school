@@ -1,3 +1,6 @@
+/* Montserrat (SIL Open Font License, see assets/fonts/OFL.txt), self-hosted, Latin subset */
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:400 900;font-display:swap;src:url("../fonts/montserrat-var.woff2") format("woff2")}
+@font-face{font-family:"Montserrat";font-style:italic;font-weight:500 700;font-display:swap;src:url("../fonts/montserrat-italic-var.woff2") format("woff2")}
 html{-webkit-text-size-adjust:100%}
 [hidden]{display:none!important}
 /* Layout: DPS-style school site. White page; navy replaces DPS green and yellow is the second accent.

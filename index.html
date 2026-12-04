@@ -115,7 +115,18 @@
     "P. Pranathi honoured by the District Educational Officer, Visakhapatnam, District Level Quiz 2026",
     "State level selection, Electoral Literacy Club Quiz 2026",
     "National Library Week 2026 prize winners"
-   ]
+   ],
+   "subjectOf": {
+    "@type": "VideoObject",
+    "@id": "showcase.html#trailer",
+    "name": "The Year Sarath Changed: 2026 Trailer",
+    "url": "showcase.html",
+    "description": "A two-minute trailer of the year at Sarath English Medium School, Pedagantyada, Visakhapatnam.",
+    "thumbnailUrl": "assets/showcase/sarath-trailer-2026.jpg",
+    "contentUrl": "assets/showcase/sarath-trailer-2026.mp4",
+    "uploadDate": "2026-12-04T18:00:00+05:30",
+    "duration": "PT1M57S"
+   }
   },
   {
    "@type": "WebSite",
@@ -218,6 +229,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Sri Ramu Akkena (MA, B.Ed) is the Chairman. He is a former government employee with 30 years of experience in education. Yoga Vardhan Akkena is the Managing Director and holds a Bachelor of Business Administration (BBA) from GITAM School of Business."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What clubs and activities does Sarath English Medium School have?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dance, singing and art clubs; personality development classes every two weeks (grooming, life skills and public speaking); a zero hour every school day; Theatre Day every two weeks; the Media Club; and creative learning with AI. Watch the 2026 trailer on the Showcase page."
      }
     },
     {
@@ -445,9 +464,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,600&display=swap">
+<link rel="preload" href="assets/fonts/montserrat-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/logo.webp">
 <link rel="preload" as="image" href="assets/img/classroom-cheer.webp" imagesrcset="assets/img/classroom-cheer-900.webp 900w, assets/img/classroom-cheer.webp 1600w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="assets/css/style.css?v=2">
@@ -517,7 +534,7 @@
   <header class="header">
     <div class="wrap">
       <a class="brand" href="#home" aria-label="Sarath English Medium School home">
-        <img src="assets/img/logo.webp" alt="" width="66" height="65">
+        <img src="assets/img/logo-134.webp" alt="" width="66" height="65">
         <span><b>SARATH</b><small>ENGLISH MEDIUM SCHOOL</small><em>KNOWLEDGE · DISCIPLINE · SUCCESS</em></span>
       </a>
       <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span></button>
@@ -576,16 +593,16 @@
         <p>Watch our 2026 trailer and the "Last year vs this year" presentation: new clubs, personality development, zero hour and this year's results.</p>
         <div class="sc-cta"><a class="btn btn-y" href="showcase.html">Watch the trailer</a><a class="btn btn-o" href="showcase.html#presentation">Presentation &amp; slides</a></div>
       </div>
-      <a class="sc-thumb" href="showcase.html" aria-label="Watch the Sarath 2026 trailer"><img src="assets/showcase/sarath-trailer-2026.jpg" alt="Sarath English Medium School 2026 trailer" width="1920" height="1080" loading="lazy"><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span></a>
+      <a class="sc-thumb" href="showcase.html" aria-label="Watch the Sarath 2026 trailer"><img src="assets/showcase/sarath-trailer-2026-640.webp" srcset="assets/showcase/sarath-trailer-2026-640.webp 640w, assets/showcase/sarath-trailer-2026.webp 1280w" sizes="(max-width: 900px) 92vw, 560px" alt="Sarath English Medium School 2026 trailer" width="1280" height="720" loading="lazy"><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span></a>
     </div>
   </section>
 
   <section id="about">
     <div class="wrap about-grid">
       <div class="about-pics reveal">
-        <img class="a1" src="assets/img/republic-day-costumes.webp" alt="Students in Republic Day costumes" loading="lazy">
-        <img class="a2" src="assets/img/classroom-reading.webp" alt="Students reading in a classroom" loading="lazy">
-        <img class="a3" src="assets/img/science-exhibits.webp" alt="Students presenting science exhibits" loading="lazy">
+        <img class="a1" src="assets/img/republic-day-costumes.webp" srcset="assets/img/republic-day-costumes-600.webp 600w, assets/img/republic-day-costumes.webp 960w" sizes="(max-width: 760px) 48vw, (max-width: 1100px) 394px, 319px" alt="Students in Republic Day costumes" loading="lazy">
+        <img class="a2" src="assets/img/classroom-reading.webp" srcset="assets/img/classroom-reading-600.webp 600w, assets/img/classroom-reading-1000.webp 1000w, assets/img/classroom-reading.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 736px, 729px" alt="Students reading in a classroom" loading="lazy">
+        <img class="a3" src="assets/img/science-exhibits.webp" srcset="assets/img/science-exhibits-600.webp 600w, assets/img/science-exhibits.webp 670w" sizes="(max-width: 760px) 40vw, (max-width: 1100px) 328px, 266px" alt="Students presenting science exhibits" loading="lazy">
         <div class="badge26"><b>26</b><span>Years of<br>excellence</span></div>
       </div>
       <div class="reveal">
@@ -605,19 +622,19 @@
         <h2>MOTTO</h2>
         <h3>Knowledge · Discipline · Success</h3>
         <p>Three words that guide every classroom, every celebration and every child at Sarath.</p>
-        <div class="pic"><img src="assets/img/freedom-fighters-costumes.webp" alt="Students dressed as freedom fighters" loading="lazy" style="object-position:center 35%"></div>
+        <div class="pic"><img src="assets/img/freedom-fighters-costumes.webp" srcset="assets/img/freedom-fighters-costumes-600.webp 600w, assets/img/freedom-fighters-costumes.webp 960w" sizes="(max-width: 760px) 89vw, (max-width: 1100px) 716px, 536px" alt="Students dressed as freedom fighters" loading="lazy" style="object-position:center 35%"></div>
       </article>
       <article class="panel p2 reveal">
         <h2>VISION</h2>
         <h3>Nurturing minds, building futures</h3>
         <p>Inspiring young minds through innovation, values and holistic growth.</p>
-        <div class="pic"><img src="assets/img/students-writing.webp" alt="Students writing together in class" loading="lazy" style="object-position:center 30%"></div>
+        <div class="pic"><img src="assets/img/students-writing.webp" srcset="assets/img/students-writing-600.webp 600w, assets/img/students-writing-1000.webp 1000w, assets/img/students-writing.webp 1600w" sizes="(max-width: 760px) 89vw, (max-width: 1100px) 716px, 536px" alt="Students writing together in class" loading="lazy" style="object-position:center 30%"></div>
       </article>
       <article class="panel p3 reveal">
         <h2>MISSION</h2>
         <h3>Confident, compassionate global citizens</h3>
         <p>A safe, modern and value-rich environment where every student excels academically and develops essential life skills.</p>
-        <div class="pic"><img src="assets/img/assembly-presenters.webp" alt="Three students presenting at an assembly" loading="lazy" style="object-position:center 30%"></div>
+        <div class="pic"><img src="assets/img/assembly-presenters.webp" srcset="assets/img/assembly-presenters-600.webp 600w, assets/img/assembly-presenters-1000.webp 1000w, assets/img/assembly-presenters.webp 1600w" sizes="(max-width: 760px) 89vw, (max-width: 1100px) 716px, 536px" alt="Three students presenting at an assembly" loading="lazy" style="object-position:center 30%"></div>
       </article>
     </div>
   </section>
@@ -629,10 +646,10 @@
         <p>We build complete individuals through clubs, technology, the arts and monthly stage events.</p>
       </div>
       <div class="progs">
-        <a class="pcard reveal" href="#videos"><img src="assets/img/media-club-speaking.webp" alt="" loading="lazy"><div><small>Media Club</small><h3>Speak with confidence</h3><p>Personality development, public speaking, debate and language fluency.</p></div></a>
-        <a class="pcard reveal" href="#videos"><img src="assets/img/awareness-performance.webp" alt="" loading="lazy"><div><small>AI &amp; Future Tech</small><h3>Ready for tomorrow</h3><p>Early exposure to Artificial Intelligence and digital literacy.</p></div></a>
-        <a class="pcard reveal" href="#gallery"><img src="assets/img/art-competition.webp" alt="" loading="lazy"><div><small>Arts &amp; Crafts</small><h3>Create and imagine</h3><p>Drawing, painting and craft that foster creativity.</p></div></a>
-        <a class="pcard reveal" href="#events"><img src="assets/img/bharatanatyam-science-expo.webp" alt="" loading="lazy" style="object-position:center 20%"><div><small>Dance, Music &amp; Events</small><h3>Find the stage</h3><p>Cultural programmes, science exhibitions and talent showcases every month.</p></div></a>
+        <a class="pcard reveal" href="#videos"><img src="assets/img/media-club-speaking.webp" srcset="assets/img/media-club-speaking-600.webp 600w, assets/img/media-club-speaking-1000.webp 1000w, assets/img/media-club-speaking.webp 1600w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 360px, 290px" alt="" loading="lazy"><div><small>Media Club</small><h3>Speak with confidence</h3><p>Personality development, public speaking, debate and language fluency.</p></div></a>
+        <a class="pcard reveal" href="#videos"><img src="assets/img/awareness-performance.webp" srcset="assets/img/awareness-performance-600.webp 600w, assets/img/awareness-performance.webp 902w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 360px, 290px" alt="" loading="lazy"><div><small>AI &amp; Future Tech</small><h3>Ready for tomorrow</h3><p>Early exposure to Artificial Intelligence and digital literacy.</p></div></a>
+        <a class="pcard reveal" href="#gallery"><img src="assets/img/art-competition.webp" srcset="assets/img/art-competition-600.webp 600w, assets/img/art-competition-1000.webp 1000w, assets/img/art-competition.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 360px, 389px" alt="" loading="lazy"><div><small>Arts &amp; Crafts</small><h3>Create and imagine</h3><p>Drawing, painting and craft that foster creativity.</p></div></a>
+        <a class="pcard reveal" href="#events"><img src="assets/img/bharatanatyam-science-expo.webp" srcset="assets/img/bharatanatyam-science-expo-600.webp 600w, assets/img/bharatanatyam-science-expo.webp 854w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 360px, 389px" alt="" loading="lazy" style="object-position:center 20%"><div><small>Dance, Music &amp; Events</small><h3>Find the stage</h3><p>Cultural programmes, science exhibitions and talent showcases every month.</p></div></a>
       </div>
     </div>
   </section>
@@ -657,7 +674,7 @@
       <h2 class="title reveal">Our <span>achievements</span></h2>
       <div class="ach-grid">
         <article class="ach-card ach-ssc reveal">
-          <img src="assets/img/ssc-toppers-building.webp" alt="SSC March 2026 toppers banner on the Sarath school building" loading="lazy">
+          <img src="assets/img/ssc-toppers-building.webp" srcset="assets/img/ssc-toppers-building-600.webp 600w, assets/img/ssc-toppers-building-1000.webp 1000w, assets/img/ssc-toppers-building.webp 1320w" sizes="(max-width: 760px) 91vw, (max-width: 1100px) 734px, 389px" alt="SSC March 2026 toppers banner on the Sarath school building" loading="lazy">
           <div class="in">
             <small>SSC March 2026 results</small>
             <h3>Our 10th class toppers</h3>
@@ -670,7 +687,7 @@
           </div>
         </article>
         <article class="ach-card reveal">
-          <img src="assets/img/pranathi-deo-award.webp" alt="P. Pranathi receiving her certificate from Sri Prem Kumar, District Educational Officer, Visakhapatnam" loading="lazy" style="object-position:52% center">
+          <img src="assets/img/pranathi-deo-award.webp" srcset="assets/img/pranathi-deo-award-600.webp 600w, assets/img/pranathi-deo-award.webp 910w" sizes="(max-width: 760px) 91vw, (max-width: 1100px) 357px, 389px" alt="P. Pranathi receiving her certificate from Sri Prem Kumar, District Educational Officer, Visakhapatnam" loading="lazy" style="object-position:52% center">
           <div class="in">
             <small>Proud moment · Electoral Literacy Club quiz</small>
             <h3>Congratulations, P. Pranathi!</h3>
@@ -679,7 +696,7 @@
           </div>
         </article>
         <article class="ach-card reveal">
-          <img src="assets/video/library-week-winners.jpg" alt="Sarath students with their National Library Week certificates and trophies" loading="lazy" style="object-position:center 30%">
+          <img src="assets/video/library-week-winners.webp" alt="Sarath students with their National Library Week certificates and trophies" loading="lazy" style="object-position:center 30%">
           <div class="in">
             <small>National Library Week</small>
             <h3>Prize winners at the library celebrations</h3>
@@ -729,7 +746,7 @@
   <section class="md" aria-labelledby="md-h">
     <div class="wrap md-grid">
       <figure class="md-photo reveal">
-        <img src="assets/img/managing-director.webp" alt="Yoga Vardhan Akkena, Managing Director of Sarath English Medium School" loading="lazy">
+        <img src="assets/img/managing-director.webp" srcset="assets/img/managing-director-600.webp 600w, assets/img/managing-director.webp 1086w" sizes="(max-width: 760px) 81vw, (max-width: 1100px) 420px, 496px" alt="Yoga Vardhan Akkena, Managing Director of Sarath English Medium School" loading="lazy">
         <figcaption><small>Managing Director</small>Yoga Vardhan Akkena <span>BBA, GITAM School of Business</span></figcaption>
       </figure>
       <div class="md-text reveal">
@@ -740,7 +757,7 @@
         <ul class="creds">
           <li>Bachelor of Business Administration (BBA)</li><li>GITAM School of Business</li>
         </ul>
-        <img class="md-2" src="assets/img/managing-director-session.webp" alt="Managing Director Yoga Vardhan Akkena presenting a session" loading="lazy">
+        <img class="md-2" src="assets/img/managing-director-session.webp" srcset="assets/img/managing-director-session-600.webp 600w, assets/img/managing-director-session.webp 1086w" sizes="(max-width: 760px) 87vw, (max-width: 1100px) 340px, 340px" alt="Managing Director Yoga Vardhan Akkena presenting a session" loading="lazy">
       </div>
     </div>
   </section>
@@ -751,26 +768,26 @@
       <h2 class="title reveal">Watch our <span>school life</span></h2>
       <h3 class="vsub reveal">Events on camera</h3>
       <div class="vgrid-wide">
-        <button class="vcard wide reveal" type="button" data-video="assets/video/students-cheering.mp4" data-cap="Playthopia Fest 2026: students cheering"><video src="assets/video/students-cheering.mp4" poster="assets/video/students-cheering.jpg" muted loop playsinline preload="none" title="Playthopia Fest 2026: students cheering"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Celebration</small><b>Playthopia Fest 2026: students cheering</b></span></button>
-        <button class="vcard wide reveal" type="button" data-video="assets/video/science-exhibition.mp4" data-cap="Science Exhibition: 150+ projects"><video src="assets/video/science-exhibition.mp4" poster="assets/video/science-exhibition.jpg" muted loop playsinline preload="none" title="Science Exhibition: 150+ projects"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Exhibition</small><b>Science Exhibition: 150+ projects</b></span></button>
-        <button class="vcard wide reveal" type="button" data-video="assets/video/independence-day-80.mp4" data-cap="80th Independence Day"><video src="assets/video/independence-day-80.mp4" poster="assets/video/independence-day-80.jpg" muted loop playsinline preload="none" title="80th Independence Day"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Celebration</small><b>80th Independence Day</b></span></button>
-        <button class="vcard wide reveal" type="button" data-video="assets/video/tricolour-dance.mp4" data-cap="Tricolour formation dance"><video src="assets/video/tricolour-dance.mp4" poster="assets/video/tricolour-dance.jpg" muted loop playsinline preload="none" title="Tricolour formation dance"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Celebration</small><b>Tricolour formation dance</b></span></button>
-        <button class="vcard wide reveal" type="button" data-video="assets/video/games-day.mp4" data-cap="Games day: musical chairs"><video src="assets/video/games-day.mp4" poster="assets/video/games-day.jpg" muted loop playsinline preload="none" title="Games day: musical chairs"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Fun &amp; games</small><b>Games day: musical chairs</b></span></button>
-        <button class="vcard wide reveal" type="button" data-video="assets/video/cricket.mp4" data-cap="Cricket on our ground"><video src="assets/video/cricket.mp4" poster="assets/video/cricket.jpg" muted loop playsinline preload="none" title="Cricket on our ground"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Sports</small><b>Cricket on our ground</b></span></button>
-        <button class="vcard wide reveal" type="button" data-video="assets/video/sports.mp4" data-cap="Playground races"><video src="assets/video/sports.mp4" poster="assets/video/sports.jpg" muted loop playsinline preload="none" title="Playground races"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Sports</small><b>Playground races</b></span></button>
+        <button class="vcard wide reveal" type="button" data-video="assets/video/students-cheering.mp4" data-cap="Playthopia Fest 2026: students cheering"><video src="assets/video/students-cheering.mp4" poster="assets/video/students-cheering.webp" muted loop playsinline preload="none" title="Playthopia Fest 2026: students cheering"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Celebration</small><b>Playthopia Fest 2026: students cheering</b></span></button>
+        <button class="vcard wide reveal" type="button" data-video="assets/video/science-exhibition.mp4" data-cap="Science Exhibition: 150+ projects"><video src="assets/video/science-exhibition.mp4" poster="assets/video/science-exhibition.webp" muted loop playsinline preload="none" title="Science Exhibition: 150+ projects"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Exhibition</small><b>Science Exhibition: 150+ projects</b></span></button>
+        <button class="vcard wide reveal" type="button" data-video="assets/video/independence-day-80.mp4" data-cap="80th Independence Day"><video src="assets/video/independence-day-80.mp4" poster="assets/video/independence-day-80.webp" muted loop playsinline preload="none" title="80th Independence Day"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Celebration</small><b>80th Independence Day</b></span></button>
+        <button class="vcard wide reveal" type="button" data-video="assets/video/tricolour-dance.mp4" data-cap="Tricolour formation dance"><video src="assets/video/tricolour-dance.mp4" poster="assets/video/tricolour-dance.webp" muted loop playsinline preload="none" title="Tricolour formation dance"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Celebration</small><b>Tricolour formation dance</b></span></button>
+        <button class="vcard wide reveal" type="button" data-video="assets/video/games-day.mp4" data-cap="Games day: musical chairs"><video src="assets/video/games-day.mp4" poster="assets/video/games-day.webp" muted loop playsinline preload="none" title="Games day: musical chairs"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Fun &amp; games</small><b>Games day: musical chairs</b></span></button>
+        <button class="vcard wide reveal" type="button" data-video="assets/video/cricket.mp4" data-cap="Cricket on our ground"><video src="assets/video/cricket.mp4" poster="assets/video/cricket.webp" muted loop playsinline preload="none" title="Cricket on our ground"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Sports</small><b>Cricket on our ground</b></span></button>
+        <button class="vcard wide reveal" type="button" data-video="assets/video/sports.mp4" data-cap="Playground races"><video src="assets/video/sports.mp4" poster="assets/video/sports.webp" muted loop playsinline preload="none" title="Playground races"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Sports</small><b>Playground races</b></span></button>
       </div>
       <h3 class="vsub reveal">Reels</h3>
       <div class="vgrid">
-        <button class="vcard reveal" type="button" data-video="assets/video/diwali-celebration.mp4" data-cap="Diwali at Sarath: diyas, sweets &amp; dancing"><video src="assets/video/diwali-celebration.mp4" poster="assets/video/diwali-celebration.jpg" muted loop playsinline preload="none" title="Diwali at Sarath: diyas, sweets &amp; dancing"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Festival</small><b>Diwali at Sarath: diyas, sweets &amp; dancing</b></span></button>
-        <button class="vcard reveal" type="button" data-video="assets/video/library-week-winners.mp4" data-cap="National Library Week prize winners"><video src="assets/video/library-week-winners.mp4" poster="assets/video/library-week-winners.jpg" muted loop playsinline preload="none" title="National Library Week prize winners"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Achievement</small><b>National Library Week prize winners</b></span></button>
-        <button class="vcard reveal" type="button" data-video="assets/video/fun-day.mp4" data-cap="When books take a break: dance, games &amp; art"><video src="assets/video/fun-day.mp4" poster="assets/video/fun-day.jpg" muted loop playsinline preload="none" title="When books take a break: dance, games &amp; art"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Fun &amp; games</small><b>When books take a break: dance, games &amp; art</b></span></button>
-        <button class="vcard reveal" type="button" data-video="assets/video/mens-day-kids.mp4" data-cap="Our little ones on the men in their lives"><video src="assets/video/mens-day-kids.mp4" poster="assets/video/mens-day-kids.jpg" muted loop playsinline preload="none" title="Our little ones on the men in their lives"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Little voices</small><b>Our little ones on the men in their lives</b></span></button>
-        <button class="vcard reveal" type="button" data-video="assets/video/speech-competition-winners.mp4" data-cap="Speech competition winners"><video src="assets/video/speech-competition-winners.mp4" poster="assets/video/speech-competition-winners.jpg" muted loop playsinline preload="none" title="Speech competition winners"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Achievement</small><b>Speech competition winners</b></span></button>
-        <button class="vcard reveal" type="button" data-video="assets/video/pre-primary-class.mp4" data-cap="Pre-primary classroom"><video src="assets/video/pre-primary-class.mp4" poster="assets/video/pre-primary-class.jpg" muted loop playsinline preload="none" title="Pre-primary classroom"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Classroom</small><b>Pre-primary classroom</b></span></button>
-        <button class="vcard reveal" type="button" data-video="assets/video/azadi.mp4" data-cap="Sarath Freedom Show 2026"><video src="assets/video/azadi.mp4" poster="assets/video/azadi.jpg" muted loop playsinline preload="none" title="Sarath Freedom Show 2026"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Celebration</small><b>Sarath Freedom Show 2026</b></span></button>
-        <button class="vcard reveal" type="button" data-video="assets/video/art.mp4" data-cap="Viksit Bharat Art Competition"><video src="assets/video/art.mp4" poster="assets/video/art.jpg" muted loop playsinline preload="none" title="Viksit Bharat Art Competition"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Competition</small><b>Viksit Bharat Art Competition</b></span></button>
-        <button class="vcard reveal" type="button" data-video="assets/video/culture.mp4" data-cap="Costumes &amp; colours"><video src="assets/video/culture.mp4" poster="assets/video/culture.jpg" muted loop playsinline preload="none" title="Costumes &amp; colours"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Culture</small><b>Costumes &amp; colours</b></span></button>
-        <button class="vcard reveal" type="button" data-video="assets/video/awareness.mp4" data-cap="Stop scrolling"><video src="assets/video/awareness.mp4" poster="assets/video/awareness.jpg" muted loop playsinline preload="none" title="Stop scrolling"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Awareness</small><b>Stop scrolling</b></span></button>
+        <button class="vcard reveal" type="button" data-video="assets/video/diwali-celebration.mp4" data-cap="Diwali at Sarath: diyas, sweets &amp; dancing"><video src="assets/video/diwali-celebration.mp4" poster="assets/video/diwali-celebration.webp" muted loop playsinline preload="none" title="Diwali at Sarath: diyas, sweets &amp; dancing"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Festival</small><b>Diwali at Sarath: diyas, sweets &amp; dancing</b></span></button>
+        <button class="vcard reveal" type="button" data-video="assets/video/library-week-winners.mp4" data-cap="National Library Week prize winners"><video src="assets/video/library-week-winners.mp4" poster="assets/video/library-week-winners.webp" muted loop playsinline preload="none" title="National Library Week prize winners"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Achievement</small><b>National Library Week prize winners</b></span></button>
+        <button class="vcard reveal" type="button" data-video="assets/video/fun-day.mp4" data-cap="When books take a break: dance, games &amp; art"><video src="assets/video/fun-day.mp4" poster="assets/video/fun-day.webp" muted loop playsinline preload="none" title="When books take a break: dance, games &amp; art"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Fun &amp; games</small><b>When books take a break: dance, games &amp; art</b></span></button>
+        <button class="vcard reveal" type="button" data-video="assets/video/mens-day-kids.mp4" data-cap="Our little ones on the men in their lives"><video src="assets/video/mens-day-kids.mp4" poster="assets/video/mens-day-kids.webp" muted loop playsinline preload="none" title="Our little ones on the men in their lives"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Little voices</small><b>Our little ones on the men in their lives</b></span></button>
+        <button class="vcard reveal" type="button" data-video="assets/video/speech-competition-winners.mp4" data-cap="Speech competition winners"><video src="assets/video/speech-competition-winners.mp4" poster="assets/video/speech-competition-winners.webp" muted loop playsinline preload="none" title="Speech competition winners"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Achievement</small><b>Speech competition winners</b></span></button>
+        <button class="vcard reveal" type="button" data-video="assets/video/pre-primary-class.mp4" data-cap="Pre-primary classroom"><video src="assets/video/pre-primary-class.mp4" poster="assets/video/pre-primary-class.webp" muted loop playsinline preload="none" title="Pre-primary classroom"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Classroom</small><b>Pre-primary classroom</b></span></button>
+        <button class="vcard reveal" type="button" data-video="assets/video/azadi.mp4" data-cap="Sarath Freedom Show 2026"><video src="assets/video/azadi.mp4" poster="assets/video/azadi.webp" muted loop playsinline preload="none" title="Sarath Freedom Show 2026"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Celebration</small><b>Sarath Freedom Show 2026</b></span></button>
+        <button class="vcard reveal" type="button" data-video="assets/video/art.mp4" data-cap="Viksit Bharat Art Competition"><video src="assets/video/art.mp4" poster="assets/video/art.webp" muted loop playsinline preload="none" title="Viksit Bharat Art Competition"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Competition</small><b>Viksit Bharat Art Competition</b></span></button>
+        <button class="vcard reveal" type="button" data-video="assets/video/culture.mp4" data-cap="Costumes &amp; colours"><video src="assets/video/culture.mp4" poster="assets/video/culture.webp" muted loop playsinline preload="none" title="Costumes &amp; colours"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Culture</small><b>Costumes &amp; colours</b></span></button>
+        <button class="vcard reveal" type="button" data-video="assets/video/awareness.mp4" data-cap="Stop scrolling"><video src="assets/video/awareness.mp4" poster="assets/video/awareness.webp" muted loop playsinline preload="none" title="Stop scrolling"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Awareness</small><b>Stop scrolling</b></span></button>
       </div>
     </div>
   </section>
@@ -783,8 +800,8 @@
         <p class="lead">Searching for the best school in your locality? Watch a Sarath parent and our students talk about the school in their own words.</p>
         <button class="btn btn-n" type="button" data-enquire style="margin-top:22px">Book a campus visit</button>
       </div>
-      <button class="vcard reveal" type="button" data-video="assets/video/parent-review.mp4" data-cap="A parent shares their experience"><video src="assets/video/parent-review.mp4" poster="assets/video/parent-review.jpg" muted loop playsinline preload="none" title="A parent shares their experience"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Parent review</small><b>A parent shares their experience</b></span></button>
-      <button class="vcard reveal" type="button" data-video="assets/video/students-speak.mp4" data-cap="Students on joining Sarath"><video src="assets/video/students-speak.mp4" poster="assets/video/students-speak.jpg" muted loop playsinline preload="none" title="Students on joining Sarath"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Student voices</small><b>Students on joining Sarath</b></span></button>
+      <button class="vcard reveal" type="button" data-video="assets/video/parent-review.mp4" data-cap="A parent shares their experience"><video src="assets/video/parent-review.mp4" poster="assets/video/parent-review.webp" muted loop playsinline preload="none" title="A parent shares their experience"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Parent review</small><b>A parent shares their experience</b></span></button>
+      <button class="vcard reveal" type="button" data-video="assets/video/students-speak.mp4" data-cap="Students on joining Sarath"><video src="assets/video/students-speak.mp4" poster="assets/video/students-speak.webp" muted loop playsinline preload="none" title="Students on joining Sarath"></video><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="cap"><small>Student voices</small><b>Students on joining Sarath</b></span></button>
     </div>
   </section>
 
@@ -793,15 +810,15 @@
       <p class="kicker reveal">Happenings</p>
       <h2 class="title reveal">Recent <span>events</span></h2>
       <div class="egrid">
-        <article class="ecard reveal"><img src="assets/img/deepotsav-class-1.webp" alt="Pre-primary students in festive clothes in front of the Sarath Deepotsav 2026 banner" loading="lazy" style="object-position:center 60%"><div><time>November 2026</time><h3>Sarath Deepotsav 2026</h3><p>Our Diwali celebration: a festival of lights, joy and togetherness, with diyas, rangoli and a puja with our little ones.</p></div></article>
-        <article class="ecard reveal"><img src="assets/img/playthopia-fest-2.webp" alt="Students in front of the Playthopia Fest 2026 banner" loading="lazy" style="object-position:center 55%"><div><time>November 2026</time><h3>Playthopia Fest 2026</h3><p>A fun-filled fest with balloons, games and class photos for every class.</p></div></article>
-        <article class="ecard reveal"><img src="assets/video/library-week-winners.jpg" alt="Students holding National Library Week certificates and trophies" loading="lazy" style="object-position:center 30%"><div><time>November 2026</time><h3>National Library Week</h3><p>Sarath students won prizes at the public library celebrations.</p></div></article>
-        <article class="ecard reveal"><img src="assets/img/bharatanatyam-science-expo.webp" alt="Bharatanatyam performance at the Science Expo" loading="lazy" style="object-position:center 25%"><div><time>February 2026</time><h3>Science Expo 2026</h3><p>150+ projects by 150+ student innovators, plus a classical dance on the expo stage.</p></div></article>
-        <article class="ecard reveal"><img src="assets/img/independence-day-assembly.webp" alt="Independence Day assembly with flags" loading="lazy" style="object-position:center"><div><time>August 2026</time><h3>80th Independence Day</h3><p>The Sarath Freedom Show 2026, with flag hoisting, a rally, salutes and prizes.</p></div></article>
-        <article class="ecard reveal"><img src="assets/video/speech-competition-winners.jpg" alt="Speech competition prize winners" loading="lazy" style="object-position:center 30%"><div><time>26 September 2026</time><h3>Seva Sankalp Abhiyan speech competition</h3><p>Our students won prizes in the Viksit Bharat 2047 speech competition.</p></div></article>
-        <article class="ecard reveal"><img src="assets/img/art-competition.webp" alt="Students drawing at the art competition" loading="lazy" style="object-position:center"><div><time>22 September 2026</time><h3>Viksit Bharat Art Competition</h3><p>Students across classes painted their vision of a developed India.</p></div></article>
-        <article class="ecard reveal"><img src="assets/video/cricket.jpg" alt="Students playing cricket on the school ground" loading="lazy" style="object-position:center"><div><time>2026</time><h3>Sports on our ground</h3><p>Cricket, races and outdoor games on the school ground.</p></div></article>
-        <article class="ecard reveal"><img src="assets/img/fancy-dress-day.webp" alt="Students in army costumes with guests" loading="lazy" style="object-position:center"><div><time>2026</time><h3>Cultural &amp; fancy dress day</h3><p>Little soldiers, freedom fighters and folk heroes took the stage.</p></div></article>
+        <article class="ecard reveal"><img src="assets/img/deepotsav-class-1.webp" srcset="assets/img/deepotsav-class-1-600.webp 600w, assets/img/deepotsav-class-1-1000.webp 1000w, assets/img/deepotsav-class-1.webp 1440w" sizes="(max-width: 760px) 91vw, (max-width: 1100px) 357px, 389px" alt="Pre-primary students in festive clothes in front of the Sarath Deepotsav 2026 banner" loading="lazy" style="object-position:center 60%"><div><time>November 2026</time><h3>Sarath Deepotsav 2026</h3><p>Our Diwali celebration: a festival of lights, joy and togetherness, with diyas, rangoli and a puja with our little ones.</p></div></article>
+        <article class="ecard reveal"><img src="assets/img/playthopia-fest-2.webp" srcset="assets/img/playthopia-fest-2-600.webp 600w, assets/img/playthopia-fest-2-1000.webp 1000w, assets/img/playthopia-fest-2.webp 1440w" sizes="(max-width: 760px) 91vw, (max-width: 1100px) 357px, 389px" alt="Students in front of the Playthopia Fest 2026 banner" loading="lazy" style="object-position:center 55%"><div><time>November 2026</time><h3>Playthopia Fest 2026</h3><p>A fun-filled fest with balloons, games and class photos for every class.</p></div></article>
+        <article class="ecard reveal"><img src="assets/video/library-week-winners.webp" alt="Students holding National Library Week certificates and trophies" loading="lazy" style="object-position:center 30%"><div><time>November 2026</time><h3>National Library Week</h3><p>Sarath students won prizes at the public library celebrations.</p></div></article>
+        <article class="ecard reveal"><img src="assets/img/bharatanatyam-science-expo.webp" srcset="assets/img/bharatanatyam-science-expo-600.webp 600w, assets/img/bharatanatyam-science-expo.webp 854w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 360px, 389px" alt="Bharatanatyam performance at the Science Expo" loading="lazy" style="object-position:center 25%"><div><time>February 2026</time><h3>Science Expo 2026</h3><p>150+ projects by 150+ student innovators, plus a classical dance on the expo stage.</p></div></article>
+        <article class="ecard reveal"><img src="assets/img/independence-day-assembly.webp" srcset="assets/img/independence-day-assembly-600.webp 600w, assets/img/independence-day-assembly-1000.webp 1000w, assets/img/independence-day-assembly.webp 1600w" sizes="(max-width: 760px) 91vw, (max-width: 1100px) 357px, 389px" alt="Independence Day assembly with flags" loading="lazy" style="object-position:center"><div><time>August 2026</time><h3>80th Independence Day</h3><p>The Sarath Freedom Show 2026, with flag hoisting, a rally, salutes and prizes.</p></div></article>
+        <article class="ecard reveal"><img src="assets/video/speech-competition-winners.webp" alt="Speech competition prize winners" loading="lazy" style="object-position:center 30%"><div><time>26 September 2026</time><h3>Seva Sankalp Abhiyan speech competition</h3><p>Our students won prizes in the Viksit Bharat 2047 speech competition.</p></div></article>
+        <article class="ecard reveal"><img src="assets/img/art-competition.webp" srcset="assets/img/art-competition-600.webp 600w, assets/img/art-competition-1000.webp 1000w, assets/img/art-competition.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 360px, 389px" alt="Students drawing at the art competition" loading="lazy" style="object-position:center"><div><time>22 September 2026</time><h3>Viksit Bharat Art Competition</h3><p>Students across classes painted their vision of a developed India.</p></div></article>
+        <article class="ecard reveal"><img src="assets/video/cricket.webp" alt="Students playing cricket on the school ground" loading="lazy" style="object-position:center"><div><time>2026</time><h3>Sports on our ground</h3><p>Cricket, races and outdoor games on the school ground.</p></div></article>
+        <article class="ecard reveal"><img src="assets/img/fancy-dress-day.webp" srcset="assets/img/fancy-dress-day-600.webp 600w, assets/img/fancy-dress-day-1000.webp 1000w, assets/img/fancy-dress-day.webp 1280w" sizes="(max-width: 760px) 91vw, (max-width: 1100px) 357px, 389px" alt="Students in army costumes with guests" loading="lazy" style="object-position:center"><div><time>2026</time><h3>Cultural &amp; fancy dress day</h3><p>Little soldiers, freedom fighters and folk heroes took the stage.</p></div></article>
       </div>
     </div>
   </section>
@@ -829,7 +846,7 @@
         <p>Nursery to high school. Visit our campus at BJR Nagar Colony, Pedagantyada, Gajuwaka, or send an enquiry and the office will call you back.</p>
         <div class="cta"><button class="btn btn-y" type="button" data-enquire>Enquire Now</button><a class="btn btn-wa" href="https://wa.me/919441368036?text=Hello%20Sarath%20School%2C%20I%20would%20like%20to%20know%20about%20admissions%202027-28." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></div>
       </div>
-      <div class="adm-pic"><img src="assets/img/costume-parade.webp" alt="Sarath students in colourful costumes" loading="lazy"></div>
+      <div class="adm-pic"><img src="assets/img/costume-parade.webp" srcset="assets/img/costume-parade-600.webp 600w, assets/img/costume-parade-1000.webp 1000w, assets/img/costume-parade.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 736px, 535px" alt="Sarath students in colourful costumes" loading="lazy"></div>
     </div>
   </section>
 
@@ -838,8 +855,8 @@
       <p class="kicker reveal">Facilities</p>
       <h2 class="title reveal">Built for <span>learning &amp; play</span></h2>
       <div class="fac-grid">
-        <div class="fcard photo f-ground reveal" style="background:var(--navy-d) url('assets/video/cricket.jpg') center/cover no-repeat"><video src="assets/video/cricket.mp4" poster="assets/video/cricket.jpg" muted loop playsinline preload="none" title="Students playing cricket on the school ground"></video><div class="in"><small>Playground</small><h3>Room to run and play</h3><p>Our school ground is open for cricket and every kind of outdoor game.</p><div class="games"><i>Cricket</i><i>Races</i><i>All outdoor games</i></div></div></div>
-        <div class="fcard photo f-class reveal"><img src="assets/img/classroom-reading.webp" alt="Students in a Sarath classroom" loading="lazy"><div class="in"><small>Classrooms</small><h3>Bright, spacious classrooms</h3><p>Smart, tech-enabled rooms where learning stays interactive and visual.</p></div></div>
+        <div class="fcard photo f-ground reveal" style="background:var(--navy-d) url('assets/video/cricket.webp') center/cover no-repeat"><video src="assets/video/cricket.mp4" poster="assets/video/cricket.webp" muted loop playsinline preload="none" title="Students playing cricket on the school ground"></video><div class="in"><small>Playground</small><h3>Room to run and play</h3><p>Our school ground is open for cricket and every kind of outdoor game.</p><div class="games"><i>Cricket</i><i>Races</i><i>All outdoor games</i></div></div></div>
+        <div class="fcard photo f-class reveal"><img src="assets/img/classroom-reading.webp" srcset="assets/img/classroom-reading-600.webp 600w, assets/img/classroom-reading-1000.webp 1000w, assets/img/classroom-reading.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 736px, 729px" alt="Students in a Sarath classroom" loading="lazy"><div class="in"><small>Classrooms</small><h3>Bright, spacious classrooms</h3><p>Smart, tech-enabled rooms where learning stays interactive and visual.</p></div></div>
         <div class="fcard icon reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-proj"/></svg></span><div class="in"><small>Projector rooms</small><h3>Learning on the big screen</h3><p>Audio-visual lessons, presentations and screenings.</p></div></div>
         <div class="fcard icon reveal"><span class="ic"><svg aria-hidden="true"><use href="#i-desk"/></svg></span><div class="in"><small>Front office</small><h3>Here to help parents</h3><p>Admissions, enquiries and day-to-day support for families.</p></div></div>
       </div>
@@ -852,7 +869,7 @@
       <h2 class="title reveal">Visit our <span>campus</span></h2>
       <div class="campus-grid">
         <figure class="campus-pic reveal">
-          <img src="assets/img/school-building.webp" alt="The Sarath English Medium School building in Pedagantyada" loading="lazy">
+          <img src="assets/img/school-building.webp" srcset="assets/img/school-building-600.webp 600w, assets/img/school-building-1000.webp 1000w, assets/img/school-building.webp 1600w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 736px, 577px" alt="The Sarath English Medium School building in Pedagantyada" loading="lazy">
           <figcaption>Our campus · Pedagantyada, Gajuwaka</figcaption>
         </figure>
         <div class="ccard reveal" id="contact">
@@ -890,6 +907,7 @@
         <details><summary>Is Sarath English Medium School recognised by the government?</summary><p>Yes. Sarath English Medium School is recognised by the Government of Andhra Pradesh.</p></details>
         <details><summary>How did Sarath students do in the SSC March 2026 exams?</summary><p>I. Mounika topped the school with 585 out of 600, followed by K. Jaswanth Sai (555), G. Sirisha (553) and D. Mohan Reddy (550).</p></details>
         <details><summary>Who leads Sarath English Medium School?</summary><p>Sri Ramu Akkena (MA, B.Ed) is the Chairman. He is a former government employee with 30 years of experience in education. Yoga Vardhan Akkena is the Managing Director and holds a Bachelor of Business Administration (BBA) from GITAM School of Business.</p></details>
+        <details><summary>What clubs and activities does Sarath English Medium School have?</summary><p>Dance, singing and art clubs; personality development classes every two weeks (grooming, life skills and public speaking); a zero hour every school day; Theatre Day every two weeks; the Media Club; and creative learning with AI. Watch the <a href="showcase.html">2026 trailer</a> on the Showcase page.</p></details>
         <details><summary>How can I contact the school by email?</summary><p>Email sarathschool2001@gmail.com or call +91 94413 68036.</p></details>
       </div>
     </div>
@@ -900,7 +918,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="brand" href="#home"><img src="assets/img/logo.webp" alt="" width="60" height="59" loading="lazy"><span><b>SARATH</b><small>ENGLISH MEDIUM SCHOOL</small></span></a>
+        <a class="brand" href="#home"><img src="assets/img/logo-134.webp" alt="" width="60" height="59" loading="lazy"><span><b>SARATH</b><small>ENGLISH MEDIUM SCHOOL</small></span></a>
         <p class="about">Sarath English Medium School (Sarath Public School), recognised by the Govt. of A.P. Nurturing minds, building futures since 2000. BJR Nagar Colony, Pedagantyada, Gajuwaka, Visakhapatnam 530044.</p>
       </div>
       <div><h3>Explore</h3><ul><li><a href="#about">Our Legacy</a></li><li><a href="showcase.html">2026 Showcase</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#programmes">Academics</a></li><li><a href="#zero-hour">Zero Hour activities</a></li><li><a href="#facilities">Facilities</a></li><li><a href="#videos">Videos</a></li><li><a href="#voices">Parent reviews</a></li><li><a href="#gallery">Gallery</a></li></ul></div>
@@ -922,7 +940,7 @@
   <div class="mbox">
     <button class="mclose" type="button" data-close aria-label="Close">✕</button>
     <div class="pop-video">
-      <video id="popVid" src="assets/video/science-exhibition.mp4" poster="assets/video/science-exhibition.jpg" muted loop playsinline preload="metadata"></video>
+      <video id="popVid" src="assets/video/science-exhibition.mp4" poster="assets/video/science-exhibition.webp" muted loop playsinline preload="metadata"></video>
       <button class="snd" id="snd" type="button">Sound on</button>
     </div>
     <div class="pop-body">

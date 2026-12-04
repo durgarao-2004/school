@@ -22,7 +22,7 @@
     ['independence-day-assembly','celebrations','Independence Day assembly'],['happy-students','classroom','Our happy students'],['awareness-performance','stage','Awareness performance']
   ];
   var mas=$('#masonry');
-  G.forEach(function(g){var b=d.createElement('button');b.type='button';b.dataset.c=g[1];b.dataset.cap=g[2];b.innerHTML='<img src="assets/img/'+g[0]+'.webp" alt="'+g[2]+'" loading="lazy">';mas.appendChild(b)});
+  G.forEach(function(g){var b=d.createElement('button');b.type='button';b.dataset.c=g[1];b.dataset.cap=g[2];b.dataset.full='assets/img/'+g[0]+'.webp';b.innerHTML='<img src="assets/img/'+g[0]+'-600.webp" alt="'+g[2]+'" loading="lazy">';mas.appendChild(b)});
   $$('.gtab').forEach(function(t){t.addEventListener('click',function(){
     $$('.gtab').forEach(function(x){x.setAttribute('aria-pressed',String(x===t))});
     $$('button',mas).forEach(function(b){b.hidden=!(t.dataset.f==='all'||b.dataset.c===t.dataset.f)});
@@ -95,7 +95,7 @@
 
   /* lightbox for photos and videos */
   function showLB(html,cap){$('#lbMedia').innerHTML=html;$('#lbCap').textContent=cap;openM('lightbox');var v=$('#lbMedia video');if(v){var p=v.play();p&&p.catch&&p.catch(function(){})}}
-  mas.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var im=$('img',b);showLB('<img src="'+im.getAttribute('src')+'" alt="'+im.alt+'">',b.dataset.cap)});
+  mas.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var im=$('img',b);showLB('<img src="'+b.dataset.full+'" alt="'+im.alt+'">',b.dataset.cap)});
   $$('.vcard').forEach(function(c){c.addEventListener('click',function(){showLB('<video src="'+c.dataset.video+'" controls playsinline></video>',c.dataset.cap)})});
   $$('[data-img]').forEach(function(c){c.addEventListener('click',function(){showLB('<img src="'+c.dataset.img+'" alt="'+c.dataset.cap.replace(/"/g,'&quot;')+'">',c.dataset.cap)})});
   $$('[data-play]').forEach(function(c){c.addEventListener('click',function(){showLB('<video src="'+c.dataset.play+'" controls playsinline></video>',c.dataset.cap)})});

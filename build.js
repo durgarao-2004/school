@@ -72,7 +72,7 @@ if (U) {
       if (o && typeof o === 'object') {
         for (const k of Object.keys(o)) {
           const v = o[k];
-          if (typeof v === 'string' && ['@id', 'url', 'logo', 'thumbnailUrl', 'contentUrl'].includes(k) && !/^https?:/.test(v)) o[k] = abs(v);
+          if (typeof v === 'string' && ['@id', 'url', 'logo', 'thumbnailUrl', 'contentUrl', 'item', 'primaryImageOfPage'].includes(k) && !/^https?:/.test(v)) o[k] = abs(v);
           else if (k === 'image') o[k] = (Array.isArray(v) ? v : [v]).map((x) => (/^https?:/.test(x) ? x : abs(x)));
           else o[k] = walk(v);
         }
