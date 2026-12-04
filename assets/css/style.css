@@ -437,3 +437,52 @@ figure{margin:0}
 .md .creds li{background:var(--yellow);color:var(--navy-d)}
 .chair-photo figcaption span,.md-photo figcaption span{display:block;font-size:.82rem;font-weight:600;opacity:.85}
 .md-name{font-weight:800;font-size:clamp(1.3rem,2.2vw,1.7rem);color:var(--yellow);margin-top:10px}
+
+/* ---------- 2026 showcase page ---------- */
+.sc-hero{background:var(--navy-d);color:#fff;padding-top:clamp(40px,6vw,72px)}
+.sc-hero .kicker{color:var(--yellow)}
+.sc-hero .title{color:#fff}
+.sc-hero .title span{color:var(--yellow)}
+.sc-lead{max-width:62ch;color:#D5DDF0;font-size:1.08rem;margin-top:18px}
+.sc-player{margin:0;position:relative}
+.sc-player video{display:block;width:100%;aspect-ratio:16/9;background:#000;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.sc-main{margin-top:clamp(28px,4vw,44px)}
+.sc-main::before{content:"";position:absolute;right:-14px;bottom:30px;width:60%;height:70%;background:var(--yellow);z-index:0}
+.sc-main video{position:relative;z-index:1}
+.sc-player figcaption{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding-top:12px}
+.sc-player figcaption b{font-weight:800;letter-spacing:.04em;text-transform:uppercase;font-size:.9rem}
+.sc-player figcaption span{color:var(--muted);font-size:.9rem}
+.sc-hero .sc-player figcaption span{color:#AFC0E4}
+.sc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,64px);align-items:center}
+.sc-text{color:var(--muted);margin-top:16px;max-width:52ch}
+.sc-downloads{display:grid;gap:12px;margin-top:24px}
+.sc-dl{display:flex;gap:16px;align-items:center;padding:14px 16px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--navy-d);transition:border-color .15s ease,transform .15s ease}
+.sc-dl:hover{border-color:var(--yellow);transform:translateY(-2px)}
+.sc-ic{flex:none;display:grid;place-items:center;width:56px;height:56px;background:var(--navy);color:var(--yellow);font-weight:900;font-size:.85rem;letter-spacing:.06em}
+.sc-dl b{display:block;font-weight:800}
+.sc-dl small{display:block;color:var(--muted);font-size:.86rem}
+.sc-points{background:var(--grey)}
+.sc-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.sc-card{display:grid;gap:8px;align-content:start;padding:22px 20px;background:#fff;border-top:5px solid var(--yellow);text-decoration:none;color:var(--navy-d);transition:transform .15s ease}
+.sc-card:hover{transform:translateY(-3px)}
+.sc-card b{font-weight:800;font-size:1.05rem}
+.sc-card span{color:var(--muted);font-size:.94rem}
+.sc-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+@media (max-width:900px){.sc-grid{grid-template-columns:1fr}.sc-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.sc-main::before{right:-8px}}
+@media (max-width:520px){.sc-cards{grid-template-columns:1fr}}
+
+/* ---------- home page: showcase band ---------- */
+.sc-band{background:var(--navy-d);color:#fff;padding-block:clamp(40px,5vw,64px)}
+.sc-band .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.sc-band .kicker{color:var(--yellow)}
+.sc-band h2{font-weight:900;font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.08;text-transform:uppercase;margin-top:8px}
+.sc-band h2 span{color:var(--yellow)}
+.sc-band p{color:#D5DDF0;margin-top:12px;max-width:52ch}
+.sc-band .sc-cta{margin-top:22px}
+.sc-thumb{position:relative;display:block;text-decoration:none}
+.sc-thumb img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.sc-thumb::before{content:"";position:absolute;left:-12px;top:-12px;width:55%;height:60%;background:var(--yellow);z-index:-1}
+.sc-thumb .play{position:absolute;left:50%;top:50%;width:78px;height:78px;margin:-39px 0 0 -39px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.sc-thumb .play svg{width:28px;height:28px;fill:var(--navy-d);margin-left:4px}
+.sc-band .sc-thumb{z-index:0}
+@media (max-width:900px){.sc-band .wrap{grid-template-columns:1fr}}

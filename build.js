@@ -65,7 +65,7 @@ if (U) {
     fs.writeFileSync(pageFile, addSeoLinks(fs.readFileSync(pageFile, 'utf8'), `${U}/${page}`));
   }
   // Structured data: make every relative url absolute
-  h = h.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/, (m, json) => {
+  const absJsonLd = (html) => html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/, (m, json) => {
     const data = JSON.parse(json);
     const walk = (o) => {
       if (Array.isArray(o)) return o.map(walk);
@@ -81,7 +81,14 @@ if (U) {
     };
     return '<script type="application/ld+json">\n' + JSON.stringify(walk(data), null, 1) + '\n</script>';
   });
+  h = absJsonLd(h);
   fs.writeFileSync(file, h);
+
+  // 2026 showcase page: canonical, social image and video structured data
+  const showFile = path.join(OUT, 'showcase.html');
+  let sh = fs.readFileSync(showFile, 'utf8');
+  sh = absJsonLd(addSeoLinks(sh, `${U}/showcase.html`));
+  fs.writeFileSync(showFile, sh);
 
   // sitemap.xml with images and videos
   const today = new Date().toISOString().slice(0, 10);
@@ -106,7 +113,22 @@ if (U) {
     </video:video>`).join('');
   const imageXml = [...new Set(imgs)].map((i) => `
     <image:image><image:loc>${abs(i)}</image:loc></image:image>`).join('');
-  const legalXml = LEGAL_PAGES.map((page) => `
+  const showVids = [...sh.matchAll(/<video id="[\w-]+" src="(assets\/showcase\/[\w-]+\.mp4)" poster="([^"]+)"[^>]*title="([^"]+)"/g)];
+  const showXml = `
+  <url>
+    <loc>${U}/showcase.html</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>${abs('assets/showcase/sarath-trailer-2026.jpg')}</image:loc></image:image>${showVids.map((v) => `
+    <video:video>
+      <video:thumbnail_loc>${abs(v[2])}</video:thumbnail_loc>
+      <video:title>${esc(v[3])}</video:title>
+      <video:description>${esc(v[3])}: Sarath English Medium School, Pedagantyada, Visakhapatnam</video:description>
+      <video:content_loc>${abs(v[1])}</video:content_loc>
+    </video:video>`).join('')}
+  </url>`;
+  const legalXml = showXml + LEGAL_PAGES.map((page) => `
   <url>
     <loc>${U}/${page}</loc>
     <changefreq>yearly</changefreq>
